@@ -4,7 +4,7 @@ setuptools.setup(
     name="dreg-djangoapp",
     version="0.0.1",
     description="dREG Django app for UI customizations",
-    packages=setuptools.find_packages(),
+    packages=setuptools.find_packages(exclude=['together']),
     install_requires=[
         'django>=1.11.16'
     ],

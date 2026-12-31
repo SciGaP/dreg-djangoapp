@@ -1,2 +1,2 @@
-dreg_djangoapp.egg-info/
+*.egg-info/
 *.pyc

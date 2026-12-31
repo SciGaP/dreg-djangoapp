@@ -1,8 +1,9 @@
-from django.conf.urls import url
+from django.urls import path
 
 from . import views
 
 app_name = 'dreg_djangoapp'
 urlpatterns = [
-    url(r'^hello/', views.hello_world, name="hello"),
+    path('tracks/<str:folder>/', views.browser_tracks, name='tracks'),
+    path('file/<str:folder>/<str:name>', views.track_file, name='track-file'),
 ]
